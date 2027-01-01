@@ -56,6 +56,23 @@ PLANS = {
     "d30": (30, 59),
 }
 
+VIP_PLANS = {
+    "d1": {"days": 1, "price": 9, "title": "VIP 1 day", "description": "VIP access for 1 day"},
+    "d3": {"days": 3, "price": 19, "title": "VIP 3 days", "description": "VIP access for 3 days"},
+    "d7": {"days": 7, "price": 34, "title": "VIP 7 days", "description": "VIP access for 7 days"},
+    "d30": {"days": 30, "price": 59, "title": "VIP 30 days", "description": "VIP access for 30 days"},
+}
+
+FREE_LIMITS = {
+    "likes": 30,
+    "messages": 3,
+}
+
+VIP_LIMITS = {
+    "likes": 999999,
+    "messages": 20,
+}
+
 FREE_LIKES_PER_DAY = 30
 REF_DAYS = 3
 REF_MAX = 20
