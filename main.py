@@ -543,7 +543,7 @@ class LikeMessage(StatesGroup):
 
 
 class SetLooking(StatesGroup):
-    choosing = State()
+    looking = State()
 
 
 # ---------------------------------------------------------------- helpers
