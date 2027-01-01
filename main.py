@@ -1164,6 +1164,11 @@ async def delete_profile(message: Message, state: FSMContext):
         return
 
     await message.answer(
+        "🗑",
+        reply_markup=ReplyKeyboardRemove(),
+    )
+
+    await message.answer(
         tr(uid, "delete_confirm"),
         reply_markup=delete_confirm_kb(uid),
     )
