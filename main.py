@@ -581,6 +581,15 @@ def contact_html(uid, name):
         return f'<a href="https://t.me/{html.escape(username)}">{html.escape(name)}</a>'
     return html.escape(name)
 
+def contact_text(uid):
+    user = db["users"].get(str(uid), {})
+    username = user.get("username")
+
+    if username:
+        return f"Контакт: @{username}"
+
+    return f"Telegram ID: {uid}"
+
 
 async def too_long(message, value, maximum):
     if len(value) > maximum:
