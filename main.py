@@ -1,4 +1,3 @@
-
 import asyncio
 import copy
 import html
@@ -57,10 +56,30 @@ PLANS = {
 }
 
 VIP_PLANS = {
-    "d1": {"days": 1, "price": 9, "title": "VIP 1 day", "description": "VIP access for 1 day"},
-    "d3": {"days": 3, "price": 19, "title": "VIP 3 days", "description": "VIP access for 3 days"},
-    "d7": {"days": 7, "price": 34, "title": "VIP 7 days", "description": "VIP access for 7 days"},
-    "d30": {"days": 30, "price": 59, "title": "VIP 30 days", "description": "VIP access for 30 days"},
+    "d1": {
+        "days": 1,
+        "price": 9,
+        "title": "VIP 1 day",
+        "description": "VIP access for 1 day",
+    },
+    "d3": {
+        "days": 3,
+        "price": 19,
+        "title": "VIP 3 days",
+        "description": "VIP access for 3 days",
+    },
+    "d7": {
+        "days": 7,
+        "price": 34,
+        "title": "VIP 7 days",
+        "description": "VIP access for 7 days",
+    },
+    "d30": {
+        "days": 30,
+        "price": 59,
+        "title": "VIP 30 days",
+        "description": "VIP access for 30 days",
+    },
 }
 
 FREE_LIMITS = {
@@ -160,7 +179,8 @@ TEXTS = {
         "no_likes": "No new likes yet.",
         "paysupport": "Payment help and refunds: write to {contact}.",
     },
-    "ru": {
+    
+        "ru": {
         "choose_lang": "Выбери язык",
         "menu": "Выбери действие",
         "btn_create": "📝 Создать анкету",
@@ -227,7 +247,49 @@ TEXTS = {
         "likes_teaser": "Тебя лайкнули: {n}. С VIP ты увидишь, кто.",
         "no_likes": "Новых лайков пока нет.",
         "paysupport": "Вопросы по оплате и возврату: пиши {contact}.",
+
+        "vip_description": "⭐ VIP — выбери подходящий тариф.",
+        "error": "Произошла ошибка.",
+        "payment_error": "Не удалось подтвердить оплату. Попробуй ещё раз.",
+        "payment_success": "Оплата прошла успешно! VIP активирован до:",
+        "payment_support": "По вопросам оплаты и возврата напиши: {contact}.",
+        "payment_refunded": "Твой платёж возвращён.",
+        "referrals_count": "Приглашено друзей",
+        "vip_search_only": "Выбор, кого искать, доступен только с VIP.",
+        "search_instruction": "Выбери, кого ты хочешь видеть в поиске.",
+        "likes_vip_only": "Просмотр тех, кто тебя лайкнул, доступен только с VIP.",
+        "who_liked_title": "Тебя лайкнули",
+        "user_not_found": "Пользователь не найден.",
+        "write_like_message": "Напиши сообщение, которое отправить вместе с лайком.",
+        "text_too_long": "Сообщение слишком длинное. Максимум 200 символов.",
+        "daily_message_limit": "Дневной лимит сообщений исчерпан.",
+        "new_like_message": "💌 Тебе отправили лайк с сообщением:",
+        "match_found": "💘 У вас взаимная симпатия!",
+        "message_sent": "Сообщение отправлено.",
+        "choose_looking": "Кого ты хочешь найти?",
+        "choose_option": "Выбери один из предложенных вариантов.",
+        "profile_not_found": "Анкета не найдена.",
+        "looking_updated": "Настройки поиска обновлены.",
+        "profile_created": "Анкета создана.",
+        "invalid_name": "Введи имя длиной от 1 до 30 символов.",
+        "enter_age": "Сколько тебе лет?",
+        "invalid_age": "Введи возраст числом.",
+        "age_minimum": "Минимальный возраст:",
+        "choose_gender": "Выбери свой пол.",
+        "enter_city": "Введи свой город.",
+        "invalid_city": "Название города должно содержать от 1 до 30 символов.",
+        "enter_about": "Расскажи немного о себе (до 300 символов).",
+        "about_too_long": "Описание слишком длинное. Максимум 300 символов.",
+        "send_photo": "Отправь хотя бы одну фотографию. Можно добавить несколько.",
+        "photo_limit": "Достигнут лимит фотографий.",
+        "send_photo_or_done": "Отправь фотографию или нажми «Готово».",
+        "cannot_like_self": "Нельзя поставить лайк самому себе.",
+        "daily_like_limit": "Дневной лимит лайков исчерпан.",
+        "new_like": "❤️ Кто-то поставил тебе лайк!",
+        "like_sent": "Лайк отправлен.",
+        "report_sent": "Жалоба отправлена.",
     },
+
     "hy": {
         "choose_lang": "Ընտրեք լեզուն",
         "menu": "Ընտրեք գործողությունը",
@@ -295,6 +357,47 @@ TEXTS = {
         "likes_teaser": "Ձեզ հավանել են՝ {n} հոգի։ VIP-ով կտեսնեք, թե ովքեր։",
         "no_likes": "Նոր լայքեր դեռ չկան։",
         "paysupport": "Վճարման և վերադարձի հարցերով գրեք՝ {contact}։",
+
+        "vip_description": "⭐ VIP․ ընտրեք համապատասխան փաթեթը։",
+        "error": "Սխալ է տեղի ունեցել։",
+        "payment_error": "Չհաջողվեց հաստատել վճարումը։ Փորձեք կրկին։",
+        "payment_success": "Վճարումը հաջողվեց։ VIP-ը ակտիվ է մինչև՝",
+        "payment_support": "Վճարման հարցերով գրեք՝ {contact}։",
+        "payment_refunded": "Ձեր վճարումը վերադարձվել է։",
+        "referrals_count": "Հրավիրված ընկերներ",
+        "vip_search_only": "Որոնման ընտրությունը հասանելի է միայն VIP-ով։",
+        "search_instruction": "Ընտրեք, թե ում եք ցանկանում տեսնել որոնման մեջ։",
+        "likes_vip_only": "Ձեզ հավանածներին տեսնելը հասանելի է միայն VIP-ով։",
+        "who_liked_title": "Ձեզ հավանել են",
+        "user_not_found": "Օգտատերը չի գտնվել։",
+        "write_like_message": "Գրեք հաղորդագրություն, որը կուղարկվի հավանելու հետ։",
+        "text_too_long": "Հաղորդագրությունը չափազանց երկար է։ Առավելագույնը 200 նիշ։",
+        "daily_message_limit": "Օրվա հաղորդագրությունների սահմանաչափը լրացել է։",
+        "new_like_message": "💌 Ձեզ հավանել են և հաղորդագրություն են ուղարկել։",
+        "match_found": "💘 Դուք փոխադարձ համակրանք ունեք։",
+        "message_sent": "Հաղորդագրությունն ուղարկվեց։",
+        "choose_looking": "Ո՞ւմ եք ցանկանում գտնել։",
+        "choose_option": "Ընտրեք առաջարկված տարբերակներից մեկը։",
+        "profile_not_found": "Հարցաթերթիկը չի գտնվել։",
+        "looking_updated": "Որոնման կարգավորումները թարմացվել են։",
+        "profile_created": "Հարցաթերթիկը ստեղծվեց։",
+        "invalid_name": "Մուտքագրեք անուն՝ 1-ից 30 նիշ։",
+        "enter_age": "Քանի՞ տարեկան եք։",
+        "invalid_age": "Մուտքագրեք տարիքը թվով։",
+        "age_minimum": "Նվազագույն տարիքը՝",
+        "choose_gender": "Ընտրեք ձեր սեռը։",
+        "enter_city": "Մուտքագրեք ձեր քաղաքը։",
+        "invalid_city": "Քաղաքի անունը պետք է լինի 1-ից 30 նիշ։",
+        "enter_about": "Պատմեք ձեր մասին (մինչև 300 նիշ)։",
+        "about_too_long": "Նկարագրությունը չափազանց երկար է։ Առավելագույնը 300 նիշ։",
+        "send_photo": "Ուղարկեք առնվազն մեկ լուսանկար։",
+        "photo_limit": "Լուսանկարների սահմանաչափը լրացել է։",
+        "send_photo_or_done": "Ուղարկեք լուսանկար կամ սեղմեք «Պատրաստ է»։",
+        "cannot_like_self": "Չեք կարող հավանել ձեր սեփական հարցաթերթիկը։",
+        "daily_like_limit": "Օրվա հավանումների սահմանաչափը լրացել է։",
+        "new_like": "❤️ Ինչ-որ մեկը հավանել է ձեզ։",
+        "like_sent": "Հավանումն ուղարկվեց։",
+        "report_sent": "Բողոքն ուղարկվեց։",
     },
 }
 
@@ -377,36 +480,44 @@ def save_db():
 async def flush_db():
     if pool is None:
         return
+
     if save_task and not save_task.done():
         try:
             await save_task
         except Exception:
             logging.exception("Previous database save failed")
+
     async with save_lock:
         await _write_db(copy.deepcopy(db))
 
 
 def get_user(uid):
     uid = str(uid)
+
     if uid not in db["users"]:
         db["users"][uid] = {
             "lang": None,
             "profile": None,
             "seen": [],
             "likes": [],
-            "reports": 0,
+            "reports": [],
             "banned": False,
             "vip_until": 0,
             "likes_day": "",
             "likes_today": 0,
             "joined": time.time(),
             "source": None,
+            "ref_count": 0,
+            "ref_rewarded": False,
         }
+
     user = db["users"][uid]
     user.setdefault("seen", [])
     user.setdefault("likes", [])
-    user.setdefault("reports", 0)
+    user.setdefault("reports", [])
     user.setdefault("banned", False)
+    user.setdefault("vip_until", 0)
+    user.setdefault("ref_count", 0)
     return user
 
 
@@ -419,8 +530,8 @@ def tr(uid, key):
 def btn(key):
     return F.text.in_({TEXTS[lang][key] for lang in TEXTS})
 
-# ---------------------------------------------------------------- keyboards
 
+# ---------------------------------------------------------------- keyboards
 
 def menu_kb(uid):
     return ReplyKeyboardMarkup(
@@ -527,7 +638,6 @@ def profile_kb(uid, target):
 
 # ---------------------------------------------------------------- states
 
-
 class Anketa(StatesGroup):
     name = State()
     age = State()
@@ -548,13 +658,14 @@ class SetLooking(StatesGroup):
 
 # ---------------------------------------------------------------- helpers
 
-
 def match_choice(value, mapping):
     value = (value or "").strip()
+
     for lang in TEXTS:
         for code, key in mapping.items():
             if value == TEXTS[lang][key]:
                 return code
+
     return None
 
 
@@ -577,9 +688,15 @@ def default_looking(gender):
 def contact_html(uid, name):
     user = db["users"].get(str(uid), {})
     username = user.get("username")
+
     if username:
-        return f'<a href="https://t.me/{html.escape(username)}">{html.escape(name)}</a>'
+        return (
+            f'<a href="https://t.me/{html.escape(username)}">'
+            f'{html.escape(name)}</a>'
+        )
+
     return html.escape(name)
+
 
 def contact_text(uid):
     user = db["users"].get(str(uid), {})
@@ -600,6 +717,7 @@ async def too_long(message, value, maximum):
             )
         )
         return True
+
     return False
 
 
@@ -609,6 +727,7 @@ def profile_caption(profile, vip=False):
     about = html.escape(str(profile.get("about", "")))
     age = profile.get("age", "")
     badge = " ⭐ VIP" if vip else ""
+
     return (
         f"<b>{name}, {age}{badge}</b>\n"
         f"📍 {city}\n\n"
@@ -648,7 +767,8 @@ async def send_profile(chat_id, profile, reply_markup=None, vip=False):
         for index, photo in enumerate(photos[:10])
     ]
 
-    messages = await bot.send_media_group(chat_id, media)
+    await bot.send_media_group(chat_id, media)
+
     if reply_markup:
         await bot.send_message(
             chat_id,
@@ -656,26 +776,31 @@ async def send_profile(chat_id, profile, reply_markup=None, vip=False):
             reply_markup=reply_markup,
         )
 
+# ---------------------------------------------------------------- referrals and profile search
 
 async def reward_referrer(uid):
     user = get_user(uid)
     referrer = user.get("source")
+
     if not referrer or user.get("ref_rewarded"):
         return
 
     referrer = str(referrer)
+
     if referrer == str(uid):
         return
 
     parent = db["users"].get(referrer)
+
     if not parent:
         return
 
-    count = parent.get("ref_count", 0)
-    if count >= REF_MAX:
+    parent.setdefault("ref_count", 0)
+
+    if parent["ref_count"] >= REF_MAX:
         return
 
-    parent["ref_count"] = count + 1
+    parent["ref_count"] += 1
     parent["vip_until"] = max(
         parent.get("vip_until", 0),
         time.time(),
@@ -706,13 +831,16 @@ async def send_next(chat_id, uid):
     for other_id, other in db["users"].items():
         if other_id == uid:
             continue
+
         if not other.get("profile") or other.get("banned"):
             continue
+
         if other_id in me.get("seen", []):
             continue
 
         profile = other["profile"]
         looking = me["profile"].get("looking", "any")
+
         if looking != "any" and profile.get("gender") != looking:
             continue
 
@@ -730,6 +858,7 @@ async def send_next(chat_id, uid):
     )
 
     target, other = candidates[0]
+
     await send_profile(
         chat_id,
         other["profile"],
@@ -740,19 +869,23 @@ async def send_next(chat_id, uid):
 
 # ---------------------------------------------------------------- start and language
 
-
 @dp.message(CommandStart())
 async def start(message: Message, command: CommandObject):
-    uid = message.from_user.id
+    uid = str(message.from_user.id)
     user = get_user(uid)
 
     user["username"] = message.from_user.username
 
     if command.args and command.args.startswith("ref_"):
         referrer = command.args[4:]
-        if referrer.isdigit() and referrer != str(uid):
-            if not user.get("source") and not user.get("profile"):
-                user["source"] = referrer
+
+        if (
+            referrer.isdigit()
+            and referrer != uid
+            and not user.get("source")
+            and not user.get("profile")
+        ):
+            user["source"] = referrer
 
     save_db()
 
@@ -777,6 +910,7 @@ async def start(message: Message, command: CommandObject):
 async def menu(message: Message, state: FSMContext):
     await state.clear()
     uid = message.from_user.id
+
     await message.answer(
         tr(uid, "menu"),
         reply_markup=menu_kb(uid),
@@ -785,7 +919,7 @@ async def menu(message: Message, state: FSMContext):
 
 @dp.callback_query(F.data.startswith("lang:"))
 async def language(callback: CallbackQuery):
-    uid = callback.from_user.id
+    uid = str(callback.from_user.id)
     lang = callback.data.split(":", 1)[1]
 
     if lang not in TEXTS:
@@ -799,23 +933,29 @@ async def language(callback: CallbackQuery):
         tr(uid, "lang_set"),
         reply_markup=menu_kb(uid),
     )
+
     await callback.answer()
 
 
 # ---------------------------------------------------------------- moderation middleware
 
-
 class BanMiddleware(BaseMiddleware):
     async def __call__(self, handler, event, data):
         user = data.get("event_from_user")
+
         if user:
             record = db["users"].get(str(user.id))
+
             if record and record.get("banned"):
                 if isinstance(event, Message):
                     await event.answer("You are banned.")
                 elif isinstance(event, CallbackQuery):
-                    await event.answer("You are banned.", show_alert=True)
+                    await event.answer(
+                        "You are banned.",
+                        show_alert=True,
+                    )
                 return
+
         return await handler(event, data)
 
 
@@ -825,11 +965,12 @@ dp.callback_query.middleware(BanMiddleware())
 
 # ---------------------------------------------------------------- admin commands
 
-
 def parse_id(message):
     parts = (message.text or "").split()
+
     if len(parts) < 2 or not parts[1].isdigit():
         return None
+
     return parts[1]
 
 
@@ -843,12 +984,18 @@ async def admin_reports(message: Message):
     rows = []
 
     for uid, user in db["users"].items():
-        reports = user.get("reports", 0)
+        reports = user.get("reports", [])
+
+        if isinstance(reports, int):
+            reports = []
+
         if reports:
             profile = user.get("profile") or {}
+
             rows.append(
                 f"{uid} | {profile.get('name', '-')} | "
-                f"{reports} жалоб | banned={user.get('banned', False)}"
+                f"{len(reports)} жалоб | "
+                f"banned={user.get('banned', False)}"
             )
 
     await message.answer(
@@ -859,11 +1006,13 @@ async def admin_reports(message: Message):
 @dp.message(Command("view"), F.from_user.id == ADMIN_ID)
 async def admin_view(message: Message):
     uid = parse_id(message)
+
     if not uid or uid not in db["users"]:
         await message.answer("Использование: /view USER_ID")
         return
 
     profile = db["users"][uid].get("profile")
+
     if not profile:
         await message.answer("Анкета не найдена.")
         return
@@ -878,6 +1027,7 @@ async def admin_view(message: Message):
 @dp.message(Command("ban"), F.from_user.id == ADMIN_ID)
 async def admin_ban(message: Message):
     uid = parse_id(message)
+
     if not uid:
         await message.answer("Использование: /ban USER_ID")
         return
@@ -892,6 +1042,7 @@ async def admin_ban(message: Message):
 @dp.message(Command("unban"), F.from_user.id == ADMIN_ID)
 async def admin_unban(message: Message):
     uid = parse_id(message)
+
     if not uid:
         await message.answer("Использование: /unban USER_ID")
         return
@@ -905,7 +1056,6 @@ async def admin_unban(message: Message):
 
 # ---------------------------------------------------------------- PostgreSQL backups
 
-
 async def make_backup():
     if pool is None:
         return
@@ -917,6 +1067,7 @@ async def make_backup():
             "INSERT INTO jigyaro_backups (data) VALUES ($1::jsonb)",
             json.dumps(snapshot, ensure_ascii=False),
         )
+
         await conn.execute(
             """
             DELETE FROM jigyaro_backups
@@ -933,6 +1084,7 @@ async def make_backup():
 async def backup_loop():
     while True:
         await asyncio.sleep(BACKUP_EVERY_HOURS * 3600)
+
         try:
             await make_backup()
             logging.info("Automatic database backup completed")
@@ -953,14 +1105,17 @@ async def admin_backup(message: Message):
 @dp.message(Command("stats"), F.from_user.id == ADMIN_ID)
 async def admin_stats(message: Message):
     users = len(db["users"])
+
     profiles = sum(
         1 for user in db["users"].values()
         if user.get("profile")
     )
+
     banned = sum(
         1 for user in db["users"].values()
         if user.get("banned")
     )
+
     payments = len(db.get("payments", []))
 
     await message.answer(
@@ -974,6 +1129,7 @@ async def admin_stats(message: Message):
 @dp.message(Command("find"), F.from_user.id == ADMIN_ID)
 async def admin_find(message: Message):
     parts = (message.text or "").split(maxsplit=1)
+
     if len(parts) < 2:
         await message.answer("Использование: /find TEXT")
         return
@@ -1000,6 +1156,7 @@ async def admin_find(message: Message):
 @dp.message(Command("dbinfo"), F.from_user.id == ADMIN_ID)
 async def admin_dbinfo(message: Message):
     users = len(db["users"])
+
     profiles = sum(
         1 for user in db["users"].values()
         if user.get("profile")
@@ -1016,12 +1173,13 @@ async def admin_dbinfo(message: Message):
 
 # ---------------------------------------------------------------- menu buttons
 
-
 @dp.message(btn("btn_create"))
 async def create(message: Message, state: FSMContext):
     uid = message.from_user.id
+
     await state.clear()
     await state.set_state(Anketa.name)
+
     await message.answer(
         tr(uid, "ask_name"),
         reply_markup=ReplyKeyboardRemove(),
@@ -1037,7 +1195,7 @@ async def browse(message: Message, state: FSMContext):
 @dp.message(btn("btn_my"))
 async def my_profile(message: Message, state: FSMContext):
     await state.clear()
-    uid = message.from_user.id
+    uid = str(message.from_user.id)
     profile = get_user(uid).get("profile")
 
     if not profile:
@@ -1054,7 +1212,7 @@ async def my_profile(message: Message, state: FSMContext):
 @dp.message(btn("btn_delete"))
 async def delete_profile(message: Message, state: FSMContext):
     await state.clear()
-    uid = message.from_user.id
+    uid = str(message.from_user.id)
     user = get_user(uid)
 
     if not user.get("profile"):
@@ -1064,6 +1222,7 @@ async def delete_profile(message: Message, state: FSMContext):
     user["profile"] = None
     user["likes"] = []
     user["seen"] = []
+
     save_db()
 
     await message.answer(
@@ -1071,68 +1230,7 @@ async def delete_profile(message: Message, state: FSMContext):
         reply_markup=menu_kb(uid),
     )
 
-
-# ---------------------------------------------------------------- VIP helpers
-
-
-def is_vip(uid):
-    return get_user(uid).get("vip_until", 0) > time.time()
-
-
-def fmt_date(timestamp):
-    return time.strftime("%d.%m.%Y", time.localtime(timestamp))
-
-
-def photo_limit(uid):
-    return MAX_PHOTOS_VIP if is_vip(uid) else MAX_PHOTOS
-
-
-def plan_label(uid, key):
-    days, price = PLANS[key]
-    base_days, base_price = PLANS["d1"]
-
-    label = tr(uid, "plan_label").format(
-        days=days,
-        price=price,
-    )
-
-    saving = round(
-        (1 - (price / days) / (base_price / base_days)) * 100
-    )
-
-    if saving > 0:
-        label += f" (−{saving}%)"
-
-    return label
-
-
-def plans_kb(uid):
-    return InlineKeyboardMarkup(
-        inline_keyboard=[
-            [
-                InlineKeyboardButton(
-                    text=plan_label(uid, key),
-                    callback_data="buy:" + key,
-                )
-            ]
-            for key in PLANS
-        ]
-    )
-
-
-def parse_payload(payload):
-    parts = payload.split(":")
-
-    if len(parts) == 3 and parts[0] == "vip":
-        return parts[1], parts[2]
-
-    if len(parts) == 2 and parts[0] == "vip":
-        return "d30", parts[1]
-
-    return None, None
-
-# ---------------------------------------------------------------- VIP, referrals, search, likes, profile creation
-
+# ---------------------------------------------------------------- VIP system
 
 @dp.message(btn("btn_vip"))
 async def vip_menu(message: Message):
@@ -1141,14 +1239,15 @@ async def vip_menu(message: Message):
 
     if is_vip(uid):
         await message.answer(
-            f"{tr(uid, 'vip_active')}\n"
-            f"{fmt_date(user.get('vip_until'))}",
-            reply_markup=plans_kb(uid)
+            tr(uid, "vip_active").format(
+                date=fmt_date(user["vip_until"])
+            ),
+            reply_markup=plans_kb(uid),
         )
     else:
         await message.answer(
             tr(uid, "vip_description"),
-            reply_markup=plans_kb(uid)
+            reply_markup=plans_kb(uid),
         )
 
 
@@ -1157,49 +1256,77 @@ async def buy_plan(callback: CallbackQuery):
     uid = str(callback.from_user.id)
     plan_id = callback.data.split(":", 1)[1]
 
-    if plan_id not in VIP_PLANS:
-        await callback.answer(tr(uid, "error"), show_alert=True)
+    plan = VIP_PLANS.get(plan_id)
+
+    if not plan:
+        await callback.answer(
+            tr(uid, "invalid_plan"),
+            show_alert=True,
+        )
         return
 
-    plan = VIP_PLANS[plan_id]
+    try:
+        await bot.send_invoice(
+            chat_id=callback.message.chat.id,
+            title=plan["title"],
+            description=plan["description"],
+            payload=f"vip:{uid}:{plan_id}",
+            provider_token="",
+            currency="XTR",
+            prices=[
+                LabeledPrice(
+                    label=plan["title"],
+                    amount=plan["price"],
+                )
+            ],
+        )
 
-    await bot.send_invoice(
-        chat_id=callback.from_user.id,
-        title=plan["title"],
-        description=plan["description"],
-        payload=f"vip:{plan_id}:{uid}",
-        provider_token="",
-        currency="XTR",
-        prices=[
-            LabeledPrice(
-                label=plan["title"],
-                amount=plan["price"]
-            )
-        ]
-    )
+        await callback.answer()
 
-    await callback.answer()
+    except Exception:
+        logging.exception("Could not create Telegram Stars invoice")
+        await callback.answer(
+            tr(uid, "payment_error"),
+            show_alert=True,
+        )
 
 
 @dp.pre_checkout_query()
 async def pre_checkout(query: PreCheckoutQuery):
-    uid = str(query.from_user.id)
-    plan_id, payer_id = parse_payload(query.invoice_payload)
+    try:
+        parts = query.invoice_payload.split(":")
 
-    if (
-        plan_id not in VIP_PLANS
-        or payer_id != uid
-        or query.currency != "XTR"
-        or query.total_amount != VIP_PLANS[plan_id]["price"]
-        or get_user(uid).get("banned")
-    ):
+        if len(parts) != 3 or parts[0] != "vip":
+            await query.answer(
+                ok=False,
+                error_message="Invalid payment payload.",
+            )
+            return
+
+        uid, plan_id = parts[1], parts[2]
+
+        if str(query.from_user.id) != uid:
+            await query.answer(
+                ok=False,
+                error_message="Payment user mismatch.",
+            )
+            return
+
+        if plan_id not in VIP_PLANS:
+            await query.answer(
+                ok=False,
+                error_message="Unknown plan.",
+            )
+            return
+
+        await query.answer(ok=True)
+
+    except Exception:
+        logging.exception("Pre-checkout validation failed")
         await query.answer(
             ok=False,
-            error_message=tr(uid, "payment_error")
+            error_message="Payment validation failed.",
         )
-        return
-
-    await query.answer(ok=True)
 
 
 @dp.message(F.successful_payment)
@@ -1207,462 +1334,545 @@ async def paid(message: Message):
     uid = str(message.from_user.id)
     payment = message.successful_payment
 
-    plan_id, payer_id = parse_payload(payment.invoice_payload)
+    try:
+        parts = payment.invoice_payload.split(":")
 
-    if (
-        plan_id not in VIP_PLANS
-        or payer_id != uid
-        or payment.currency != "XTR"
-        or payment.total_amount != VIP_PLANS[plan_id]["price"]
-    ):
+        if len(parts) != 3 or parts[0] != "vip":
+            await message.answer(tr(uid, "payment_error"))
+            return
+
+        payload_uid, plan_id = parts[1], parts[2]
+
+        if payload_uid != uid or plan_id not in VIP_PLANS:
+            await message.answer(tr(uid, "payment_error"))
+            return
+
+        charge_id = payment.telegram_payment_charge_id
+
+        payments = db.setdefault("payments", [])
+
+        if any(
+            isinstance(item, dict)
+            and item.get("charge_id") == charge_id
+            for item in payments
+        ):
+            await message.answer(tr(uid, "payment_success"))
+            return
+
+        plan = VIP_PLANS[plan_id]
+        user = get_user(uid)
+
+        user["vip_until"] = max(
+            user.get("vip_until", 0),
+            time.time(),
+        ) + plan["days"] * 86400
+
+        payments.append({
+            "charge_id": charge_id,
+            "user_id": uid,
+            "plan_id": plan_id,
+            "amount": payment.total_amount,
+            "currency": payment.currency,
+            "created_at": int(time.time()),
+        })
+
+        save_db()
+
+        await message.answer(
+            tr(uid, "payment_success"),
+            reply_markup=menu_kb(uid),
+        )
+
+    except Exception:
+        logging.exception("Payment processing failed")
         await message.answer(tr(uid, "payment_error"))
-        return
-
-    user = get_user(uid)
-    plan = VIP_PLANS[plan_id]
-
-    now = int(time.time())
-    current_until = user.get("vip_until", 0)
-
-    if current_until > now:
-        start_from = current_until
-    else:
-        start_from = now
-
-    user["vip_until"] = start_from + plan["days"] * 86400
-
-    db.setdefault("payments", []).append({
-        "user_id": uid,
-        "plan": plan_id,
-        "amount": payment.total_amount,
-        "currency": payment.currency,
-        "telegram_payment_charge_id": payment.telegram_payment_charge_id,
-        "provider_payment_charge_id": payment.provider_payment_charge_id,
-        "date": now
-    })
-
-    save_db()
-
-    await message.answer(
-        f"{tr(uid, 'payment_success')}\n"
-        f"{fmt_date(user['vip_until'])}",
-        reply_markup=menu_kb(uid)
-    )
 
 
 @dp.message(Command("paysupport"))
 async def paysupport(message: Message):
     uid = str(message.from_user.id)
-    await message.answer(tr(uid, "payment_support"))
+
+    await message.answer(
+        tr(uid, "payment_support").format(
+            contact=PAY_CONTACT
+        )
+    )
 
 
 @dp.message(Command("refund"), F.from_user.id == ADMIN_ID)
 async def admin_refund(message: Message):
-    uid = parse_id(message)
+    parts = (message.text or "").split(maxsplit=1)
 
-    if uid is None:
-        await message.answer("Использование: /refund USER_ID")
+    if len(parts) < 2:
+        await message.answer(
+            "Использование: /refund TELEGRAM_PAYMENT_CHARGE_ID"
+        )
         return
 
-    payments = [
-        p for p in db.get("payments", [])
-        if p.get("user_id") == str(uid)
-        and not p.get("refunded")
-    ]
+    charge_id = parts[1]
+    payments = db.setdefault("payments", [])
 
-    if not payments:
-        await message.answer("Не найден неоплаченный платёж.")
+    payment = next(
+        (
+            item for item in payments
+            if isinstance(item, dict)
+            and item.get("charge_id") == charge_id
+        ),
+        None,
+    )
+
+    if not payment:
+        await message.answer("Платёж не найден.")
         return
-
-    payment = payments[-1]
 
     try:
         await bot.refund_star_payment(
-            user_id=int(uid),
-            telegram_payment_charge_id=payment[
-                "telegram_payment_charge_id"
-            ]
+            user_id=int(payment["user_id"]),
+            telegram_payment_charge_id=charge_id,
         )
-    except Exception as e:
-        logging.exception("Refund failed")
-        await message.answer(f"Ошибка возврата: {e}")
-        return
 
-    payment["refunded"] = True
+        payment["refunded"] = True
+        payment["refunded_at"] = int(time.time())
 
-    user = get_user(uid)
-    user["vip_until"] = 0
+        user = get_user(payment["user_id"])
+        user["vip_until"] = 0
 
-    save_db()
+        save_db()
 
-    await message.answer(f"Возврат выполнен для {uid}.")
+        await message.answer("Возврат выполнен.")
 
-    try:
-        await bot.send_message(
-            int(uid),
-            tr(uid, "payment_refunded")
-        )
+        try:
+            await bot.send_message(
+                int(payment["user_id"]),
+                tr(payment["user_id"], "payment_refunded"),
+            )
+        except Exception:
+            logging.exception("Refund notification failed")
+
     except Exception:
-        pass
+        logging.exception("Refund failed")
+        await message.answer("Не удалось выполнить возврат.")
 
+
+# ---------------------------------------------------------------- referrals
 
 @dp.message(btn("btn_invite"))
 async def invite(message: Message):
     uid = str(message.from_user.id)
-    me = await bot.get_me()
-
-    link = f"https://t.me/{me.username}?start=ref_{uid}"
-
     user = get_user(uid)
-    referrals = len(user.get("referrals", []))
+
+    bot_info = await bot.get_me()
+    link = f"https://t.me/{bot_info.username}?start=ref_{uid}"
+    count = user.get("ref_count", 0)
 
     await message.answer(
-        f"{tr(uid, 'invite_text')}\n\n"
-        f"{link}\n\n"
-        f"{tr(uid, 'referrals_count')}: {referrals}",
-        disable_web_page_preview=True
+        tr(uid, "invite_text").format(
+            days=REF_DAYS,
+            link=link,
+            n=count,
+        ),
+        disable_web_page_preview=True,
     )
 
+
+# ---------------------------------------------------------------- search preferences
 
 @dp.message(btn("btn_search"))
 async def search_menu(message: Message):
     uid = str(message.from_user.id)
 
-    if not is_vip(uid):
-        await message.answer(
-            tr(uid, "vip_search_only"),
-            reply_markup=plans_kb(uid)
+    await message.answer(
+        tr(uid, "search_description"),
+        reply_markup=search_kb(uid),
+    )
+
+
+@dp.callback_query(F.data == "set_looking")
+async def set_looking(callback: CallbackQuery):
+    uid = str(callback.from_user.id)
+
+    await callback.message.answer(
+        tr(uid, "choose_looking"),
+        reply_markup=looking_kb(uid),
+    )
+
+    await callback.answer()
+
+
+@dp.callback_query(F.data.startswith("looking:"))
+async def looking_choice(callback: CallbackQuery):
+    uid = str(callback.from_user.id)
+    value = callback.data.split(":", 1)[1]
+
+    if value not in {"male", "female", "any"}:
+        await callback.answer()
+        return
+
+    user = get_user(uid)
+
+    if not user.get("profile"):
+        await callback.answer(
+            tr(uid, "need_profile"),
+            show_alert=True,
         )
         return
 
-    await message.answer(
-        tr(uid, "search_instruction"),
-        reply_markup=menu_kb(uid)
+    user["profile"]["looking"] = value
+    save_db()
+
+    await callback.message.answer(
+        tr(uid, "looking_saved"),
+        reply_markup=menu_kb(uid),
     )
 
+    await callback.answer()
+
+
+# ---------------------------------------------------------------- likes
 
 @dp.message(btn("btn_likes"))
 async def who_liked(message: Message):
     uid = str(message.from_user.id)
     user = get_user(uid)
 
-    if not is_vip(uid):
-        await message.answer(
-            tr(uid, "likes_vip_only"),
-            reply_markup=plans_kb(uid)
-        )
-        return
+    found = []
 
-    likers = []
-
-    for other_id, other in db.get("users", {}).items():
+    for other_id, other in db["users"].items():
         if other_id == uid:
             continue
 
-        if other.get("banned") or not other.get("profile"):
+        if not other.get("profile") or other.get("banned"):
             continue
 
-        if uid in other.get("likes", []) and other_id not in user.get("likes", []):
-            likers.append(other["profile"])
+        if uid in other.get("likes", []):
+            if other_id not in user.get("likes", []):
+                found.append((other_id, other))
 
-    if not likers:
+    if not found:
         await message.answer(tr(uid, "no_likes"))
         return
 
     await message.answer(
-        f"{tr(uid, 'who_liked_title')}: {len(likers)}"
+        tr(uid, "likes_found").format(n=len(found))
     )
 
-    for profile in likers[:10]:
+    for other_id, other in found[:20]:
         await send_profile(
             message.chat.id,
-            profile,
-            reply_markup=profile_kb(profile["id"], uid),
-            vip=True
+            other["profile"],
+            profile_kb(uid, other_id),
+            vip=is_vip(other_id),
         )
 
 
-@dp.callback_query(F.data.regexp(r"^msg:\d+$"))
-async def like_with_message(callback: CallbackQuery, state: FSMContext):
+@dp.callback_query(F.data.startswith("like:"))
+async def like_profile(callback: CallbackQuery):
     uid = str(callback.from_user.id)
-    target_id = callback.data.split(":")[1]
+    target_id = callback.data.split(":", 1)[1]
 
-    if target_id not in db.get("users", {}):
-        await callback.answer(tr(uid, "user_not_found"), show_alert=True)
-        return
-
-    await state.update_data(
-        target_id=target_id,
-        original_message_id=callback.message.message_id
-    )
-
-    await state.set_state(LikeMessage.waiting)
-
-    await callback.message.answer(tr(uid, "write_like_message"))
-    await callback.answer()
-
-
-@dp.message(LikeMessage.waiting)
-async def like_message_text(message: Message, state: FSMContext):
-    uid = str(message.from_user.id)
-    data = await state.get_data()
-    target_id = data.get("target_id")
-
-    if not target_id or target_id not in db.get("users", {}):
-        await state.clear()
-        await message.answer(tr(uid, "user_not_found"))
-        return
-
-    text = (message.text or "").strip()
-
-    if not text:
-        await message.answer(tr(uid, "text_only"))
-        return
-
-    if len(text) > 500:
-        await message.answer(tr(uid, "text_too_long"))
+    if target_id == uid:
+        await callback.answer()
         return
 
     user = get_user(uid)
-    target = get_user(target_id)
+    target = db["users"].get(target_id)
 
-    if target.get("banned") or not target.get("profile"):
+    if not target or not target.get("profile"):
+        await callback.answer(
+            tr(uid, "profile_unavailable"),
+            show_alert=True,
+        )
+        return
+
+    likes = user.setdefault("likes", [])
+
+    if target_id not in likes:
+        likes.append(target_id)
+        save_db()
+
+    target_likes = target.setdefault("likes", [])
+
+    if uid in target_likes:
+        try:
+            await bot.send_message(
+                int(target_id),
+                tr(target_id, "mutual_like"),
+            )
+            await bot.send_message(
+                int(uid),
+                tr(uid, "mutual_like"),
+            )
+        except Exception:
+            logging.exception("Could not send mutual like notification")
+
+    await callback.answer(tr(uid, "liked"))
+
+
+@dp.callback_query(F.data.startswith("skip:"))
+async def skip_profile(callback: CallbackQuery):
+    uid = str(callback.from_user.id)
+    target_id = callback.data.split(":", 1)[1]
+
+    user = get_user(uid)
+    seen = user.setdefault("seen", [])
+
+    if target_id not in seen:
+        seen.append(target_id)
+        save_db()
+
+    await callback.answer()
+
+    await send_next(
+        callback.message.chat.id,
+        uid,
+    )
+
+
+# ---------------------------------------------------------------- like message
+
+@dp.callback_query(F.data.startswith("message:"))
+async def start_like_message(callback: CallbackQuery, state: FSMContext):
+    uid = str(callback.from_user.id)
+    target_id = callback.data.split(":", 1)[1]
+
+    target = db["users"].get(target_id)
+
+    if not target or not target.get("profile"):
+        await callback.answer(
+            tr(uid, "profile_unavailable"),
+            show_alert=True,
+        )
+        return
+
+    await state.clear()
+    await state.update_data(target_id=target_id)
+    await state.set_state(LikeMessage.text)
+
+    await callback.message.answer(
+        tr(uid, "write_like_message").format(
+            limit=MAX_LIKE_MSG
+        ),
+        reply_markup=ReplyKeyboardRemove(),
+    )
+
+    await callback.answer()
+
+
+@dp.message(LikeMessage.text)
+async def like_message_text(message: Message, state: FSMContext):
+    uid = str(message.from_user.id)
+    data = await state.get_data()
+    target_id = str(data.get("target_id", ""))
+
+    target = db["users"].get(target_id)
+
+    if not target or not target.get("profile"):
         await state.clear()
-        await message.answer(tr(uid, "user_not_found"))
+        await message.answer(tr(uid, "profile_unavailable"))
         return
 
-    today = time.strftime("%Y-%m-%d", time.gmtime())
+    text_value = (message.text or "").strip()
 
-    if user.get("message_day") != today:
-        user["message_day"] = today
-        user["messages_today"] = 0
-
-    limit = VIP_LIMITS["messages"] if is_vip(uid) else FREE_LIMITS["messages"]
-
-    if user.get("messages_today", 0) >= limit:
-        await message.answer(tr(uid, "daily_message_limit"))
+    if not text_value:
+        await message.answer(tr(uid, "empty_message"))
         return
 
-    user["messages_today"] = user.get("messages_today", 0) + 1
-
-    target.setdefault("seen", [])
-    target.setdefault("likes", [])
-
-    if uid not in target["seen"]:
-        target["seen"].append(uid)
-
-    if uid not in user.setdefault("likes", []):
-        user["likes"].append(uid)
-
-    save_db()
-
-    sender_profile = user.get("profile")
+    if len(text_value) > MAX_LIKE_MSG:
+        await message.answer(
+            tr(uid, "message_too_long").format(
+                limit=MAX_LIKE_MSG
+            )
+        )
+        return
 
     try:
         await bot.send_message(
             int(target_id),
-            f"{tr(target_id, 'new_like_message')}\n\n"
-            f"{text}",
-            reply_markup=profile_kb(uid, target_id)
+            tr(target_id, "received_like_message").format(
+                name=get_user(uid).get("profile", {}).get("name", "-"),
+                text=text_value,
+            ),
+            reply_markup=profile_kb(target_id, uid),
         )
 
-        if sender_profile:
-            await send_profile(
-                int(target_id),
-                sender_profile,
-                vip=True
-            )
-    except Exception:
-        pass
+        user = get_user(uid)
+        likes = user.setdefault("likes", [])
 
-    if uid in target.get("likes", []):
-        try:
-            await bot.send_message(
-                int(uid),
-                tr(uid, "match_found")
-            )
-            await bot.send_message(
-                int(target_id),
-                tr(target_id, "match_found")
-            )
+        if target_id not in likes:
+            likes.append(target_id)
 
-            await bot.send_message(
-                int(uid),
-                contact_text(target_id)
-            )
-            await bot.send_message(
-                int(target_id),
-                contact_text(uid)
-            )
-        except Exception:
-            pass
+        save_db()
 
-    original_id = data.get("original_message_id")
-
-    if original_id:
-        try:
-            await bot.edit_message_reply_markup(
-                chat_id=message.chat.id,
-                message_id=original_id,
-                reply_markup=None
-            )
-        except Exception:
-            pass
-
-    await state.clear()
-    await message.answer(tr(uid, "message_sent"), reply_markup=menu_kb(uid))
-    await send_next(message.chat.id, uid)
-
-
-@dp.callback_query(F.data == "set_looking")
-async def set_looking_start(callback: CallbackQuery, state: FSMContext):
-    uid = str(callback.from_user.id)
-
-    await state.set_state(SetLooking.looking)
-    await callback.message.answer(
-        tr(uid, "choose_looking"),
-        reply_markup=looking_kb(uid)
-    )
-    await callback.answer()
-
-
-@dp.message(SetLooking.looking)
-async def set_looking_finish(message: Message, state: FSMContext):
-    uid = str(message.from_user.id)
-    choice = match_choice(message.text, LOOKING_KEYS)
-
-    if not choice:
-        await message.answer(tr(uid, "choose_option"))
-        return
-
-    user = get_user(uid)
-
-    if not user.get("profile"):
         await state.clear()
-        await message.answer(tr(uid, "profile_not_found"))
+
+        await message.answer(
+            tr(uid, "message_sent"),
+            reply_markup=menu_kb(uid),
+        )
+
+    except Exception:
+        logging.exception("Could not send like message")
+        await message.answer(tr(uid, "message_send_error"))
+
+
+# ---------------------------------------------------------------- reports
+
+@dp.callback_query(F.data.startswith("report:"))
+async def report_profile(callback: CallbackQuery):
+    uid = str(callback.from_user.id)
+    target_id = callback.data.split(":", 1)[1]
+
+    if uid == target_id:
+        await callback.answer()
         return
 
-    user["profile"]["looking"] = choice
+    target = db["users"].get(target_id)
+
+    if not target or not target.get("profile"):
+        await callback.answer(
+            tr(uid, "profile_unavailable"),
+            show_alert=True,
+        )
+        return
+
+    reports = target.get("reports", [])
+
+    if not isinstance(reports, list):
+        reports = []
+
+    target["reports"] = reports
+
+    if uid in reports:
+        await callback.answer(
+            tr(uid, "already_reported"),
+            show_alert=True,
+        )
+        return
+
+    reports.append(uid)
     save_db()
 
-    await state.clear()
-
-    await message.answer(
-        tr(uid, "looking_updated"),
-        reply_markup=menu_kb(uid)
+    await callback.answer(
+        tr(uid, "report_sent"),
+        show_alert=True,
     )
 
+    if len(reports) >= REPORTS_TO_HIDE:
+        logging.warning(
+            "Profile %s reached report threshold: %s",
+            target_id,
+            len(reports),
+        )
 
-# ---------------------------------------------------------------- анкета
+# ---------------------------------------------------------------- missing English translations
+
+TEXTS["en"].update({
+    "vip_description": "Get VIP access and additional features.",
+    "vip_active": "VIP is active until {date}.",
+    "invalid_plan": "This plan is unavailable.",
+    "payment_error": "Payment processing error. Please contact support.",
+    "payment_success": "Payment successful. VIP access has been activated.",
+    "payment_support": "Payment support and refunds: {contact}.",
+    "payment_refunded": "Your payment has been refunded.",
+    "ref_reward": "Your referral registered. You received {days} days of VIP!",
+    "need_profile": "Create your profile first.",
+    "no_profile": "You don't have a profile yet.",
+    "deleted": "Your profile has been deleted.",
+    "no_more": "There are no more profiles to show right now.",
+    "search_description": "Choose who you want to meet.",
+    "choose_looking": "Who would you like to meet?",
+    "looking_saved": "Your search preferences have been saved.",
+    "no_likes": "You don't have any new likes.",
+    "likes_found": "You have {n} new likes.",
+    "profile_unavailable": "This profile is no longer available.",
+    "liked": "Like sent.",
+    "mutual_like": "It's a match! You both liked each other.",
+    "write_like_message": "Write a message. Maximum length: {limit} characters.",
+    "empty_message": "The message cannot be empty.",
+    "message_too_long": "Your message is too long. Maximum: {limit} characters.",
+    "received_like_message": "You received a message from {name}:\n\n{text}",
+    "message_sent": "Message sent.",
+    "message_send_error": "Couldn't send the message. Please try again.",
+    "already_reported": "You have already reported this profile.",
+    "report_sent": "Your report has been submitted.",
+    "ask_name": "What's your name?",
+    "ask_age": "How old are you?",
+    "ask_gender": "Choose your gender.",
+    "ask_city": "Which city do you live in?",
+    "ask_about": "Tell us a little about yourself.",
+    "ask_photo": "Send a photo for your profile.",
+    "photo_limit": "You can add up to {limit} photos.",
+    "send_photo_or_done": "Send a photo or press Done.",
+    "profile_created": "Your profile has been created.",
+    "invalid_age": "Enter a valid age.",
+    "invalid_name": "Enter a valid name.",
+    "invalid_city": "Enter a valid city.",
+    "invalid_about": "Your description is too long.",
+    "need_photo": "Please send at least one photo.",
+    "btn_done": "Done",
+    "lang_set": "Language saved.",
+})
 
 
-async def finish_profile(message: Message, state: FSMContext):
-    uid = str(message.from_user.id)
-    data = await state.get_data()
-
-    profile = {
-        "id": uid,
-        "name": data["name"],
-        "age": data["age"],
-        "gender": data["gender"],
-        "looking": data["looking"],
-        "city": data["city"],
-        "about": data["about"],
-        "photos": data.get("photos", [])
-    }
-
-    user = get_user(uid)
-    user["profile"] = profile
-    user.setdefault("likes", [])
-    user.setdefault("seen", [])
-    user.setdefault("reports", [])
-
-    save_db()
-    await state.clear()
-
-    await message.answer(
-        tr(uid, "profile_created"),
-        reply_markup=menu_kb(uid)
-    )
-
-    await send_profile(
-        message.chat.id,
-        profile,
-        vip=is_vip(uid)
-    )
-
+# ---------------------------------------------------------------- profile creation
 
 @dp.message(Anketa.name)
 async def anketa_name(message: Message, state: FSMContext):
     uid = str(message.from_user.id)
     name = (message.text or "").strip()
 
-    if not name or len(name) > 30:
+    if not name or len(name) > MAX_NAME:
         await message.answer(tr(uid, "invalid_name"))
         return
 
     await state.update_data(name=name)
     await state.set_state(Anketa.age)
 
-    await message.answer(tr(uid, "enter_age"))
+    await message.answer(tr(uid, "ask_age"))
 
 
 @dp.message(Anketa.age)
 async def anketa_age(message: Message, state: FSMContext):
     uid = str(message.from_user.id)
+    value = (message.text or "").strip()
 
-    try:
-        age = int((message.text or "").strip())
-    except ValueError:
+    if not value.isdigit():
         await message.answer(tr(uid, "invalid_age"))
         return
 
-    if age < MIN_AGE or age > 99:
-        await message.answer(
-            f"{tr(uid, 'age_minimum')} {MIN_AGE}"
-        )
+    age = int(value)
+
+    if age < MIN_AGE or age > MAX_AGE:
+        await message.answer(tr(uid, "invalid_age"))
         return
 
     await state.update_data(age=age)
     await state.set_state(Anketa.gender)
 
     await message.answer(
-        tr(uid, "choose_gender"),
-        reply_markup=gender_kb(uid)
+        tr(uid, "ask_gender"),
+        reply_markup=gender_kb(uid),
     )
 
 
-@dp.message(Anketa.gender)
-async def anketa_gender(message: Message, state: FSMContext):
-    uid = str(message.from_user.id)
-    choice = match_choice(message.text, GENDER_KEYS)
+@dp.callback_query(Anketa.gender, F.data.startswith("gender:"))
+async def anketa_gender(callback: CallbackQuery, state: FSMContext):
+    uid = str(callback.from_user.id)
+    gender = callback.data.split(":", 1)[1]
 
-    if not choice:
-        await message.answer(tr(uid, "choose_option"))
+    if gender not in {"male", "female"}:
+        await callback.answer()
         return
 
-    await state.update_data(gender=choice)
-    await state.set_state(Anketa.looking)
-
-    await message.answer(
-        tr(uid, "choose_looking"),
-        reply_markup=looking_kb(uid)
-    )
-
-
-@dp.message(Anketa.looking)
-async def anketa_looking(message: Message, state: FSMContext):
-    uid = str(message.from_user.id)
-    choice = match_choice(message.text, LOOKING_KEYS)
-
-    if not choice:
-        await message.answer(tr(uid, "choose_option"))
-        return
-
-    await state.update_data(looking=choice)
+    await state.update_data(gender=gender)
     await state.set_state(Anketa.city)
 
-    await message.answer(tr(uid, "enter_city"))
+    await callback.message.answer(
+        tr(uid, "ask_city"),
+        reply_markup=ReplyKeyboardRemove(),
+    )
+
+    await callback.answer()
 
 
 @dp.message(Anketa.city)
@@ -1670,14 +1880,14 @@ async def anketa_city(message: Message, state: FSMContext):
     uid = str(message.from_user.id)
     city = (message.text or "").strip()
 
-    if not city or len(city) > 60:
+    if not city or len(city) > MAX_CITY:
         await message.answer(tr(uid, "invalid_city"))
         return
 
     await state.update_data(city=city)
     await state.set_state(Anketa.about)
 
-    await message.answer(tr(uid, "enter_about"))
+    await message.answer(tr(uid, "ask_about"))
 
 
 @dp.message(Anketa.about)
@@ -1685,16 +1895,17 @@ async def anketa_about(message: Message, state: FSMContext):
     uid = str(message.from_user.id)
     about = (message.text or "").strip()
 
-    if len(about) > 500:
-        await message.answer(tr(uid, "about_too_long"))
+    if len(about) > MAX_ABOUT:
+        await message.answer(tr(uid, "invalid_about"))
         return
 
-    await state.update_data(about=about, photos=[])
+    await state.update_data(about=about)
+    await state.update_data(photos=[])
     await state.set_state(Anketa.photo)
 
     await message.answer(
-        tr(uid, "send_photo"),
-        reply_markup=cancel_kb(uid)
+        tr(uid, "ask_photo"),
+        reply_markup=done_kb(uid),
     )
 
 
@@ -1704,10 +1915,10 @@ async def anketa_photo(message: Message, state: FSMContext):
     data = await state.get_data()
     photos = data.get("photos", [])
 
-    limit = photo_limit(uid)
-
-    if len(photos) >= limit:
-        await message.answer(tr(uid, "photo_limit"))
+    if len(photos) >= MAX_PHOTOS:
+        await message.answer(
+            tr(uid, "photo_limit").format(limit=MAX_PHOTOS)
+        )
         return
 
     photos.append(message.photo[-1].file_id)
@@ -1715,171 +1926,153 @@ async def anketa_photo(message: Message, state: FSMContext):
     await state.update_data(photos=photos)
 
     await message.answer(
-        f"{tr(uid, 'photo_added')} ({len(photos)}/{limit})",
-        reply_markup=done_kb(uid)
+        tr(uid, "photo_limit").format(limit=MAX_PHOTOS)
     )
 
 
-@dp.message(Anketa.photo, F.text == "Готово")
-async def anketa_done_ru(message: Message, state: FSMContext):
-    await finish_profile(message, state)
+@dp.message(Anketa.photo, btn("btn_done"))
+async def anketa_done(message: Message, state: FSMContext):
+    uid = str(message.from_user.id)
+    data = await state.get_data()
 
+    if not data.get("photos"):
+        await message.answer(tr(uid, "need_photo"))
+        return
 
-@dp.message(Anketa.photo, F.text == "Done")
-async def anketa_done_en(message: Message, state: FSMContext):
-    await finish_profile(message, state)
-
-
-@dp.message(Anketa.photo, F.text == "Ավարտել")
-async def anketa_done_hy(message: Message, state: FSMContext):
-    await finish_profile(message, state)
+    await finish_profile(message, state, data)
 
 
 @dp.message(Anketa.photo)
 async def anketa_bad_photo(message: Message):
     uid = str(message.from_user.id)
+
     await message.answer(tr(uid, "send_photo_or_done"))
 
 
-# ---------------------------------------------------------------- реакции на анкеты
-
-
-@dp.callback_query(F.data.regexp(r"^(like|skip|report):\d+$"))
-async def react(callback: CallbackQuery):
-    uid = str(callback.from_user.id)
-    action, target_id = callback.data.split(":", 1)
-
-    if target_id == uid:
-        await callback.answer(tr(uid, "cannot_like_self"), show_alert=True)
-        return
-
+async def finish_profile(
+    message: Message,
+    state: FSMContext,
+    data: dict,
+):
+    uid = str(message.from_user.id)
     user = get_user(uid)
-    target = db.get("users", {}).get(target_id)
 
-    if not target or target.get("banned") or not target.get("profile"):
-        await callback.answer(tr(uid, "user_not_found"), show_alert=True)
+    user["profile"] = {
+        "id": uid,
+        "name": data["name"],
+        "age": data["age"],
+        "gender": data["gender"],
+        "city": data["city"],
+        "about": data.get("about", ""),
+        "photos": data.get("photos", []),
+        "looking": user.get("profile", {}).get(
+            "looking",
+            "any",
+        ),
+        "created_at": int(time.time()),
+    }
+
+    user.setdefault("likes", [])
+    user.setdefault("seen", [])
+    user.setdefault("ref_count", 0)
+    user.setdefault("ref_rewarded", False)
+
+    reports = user.get("reports", [])
+
+    if not isinstance(reports, list):
+        reports = []
+
+    user["reports"] = reports
+
+    save_db()
+
+    await reward_referrer(uid)
+
+    await state.clear()
+
+    await message.answer(
+        tr(uid, "profile_created"),
+        reply_markup=menu_kb(uid),
+    )
+
+
+# ---------------------------------------------------------------- profile actions
+
+@dp.callback_query(F.data == "next")
+async def next_profile(callback: CallbackQuery):
+    uid = str(callback.from_user.id)
+
+    await callback.answer()
+
+    await send_next(
+        callback.message.chat.id,
+        uid,
+    )
+
+
+@dp.callback_query(F.data == "my_profile")
+async def callback_my_profile(callback: CallbackQuery):
+    uid = str(callback.from_user.id)
+    profile = get_user(uid).get("profile")
+
+    if not profile:
+        await callback.answer(
+            tr(uid, "no_profile"),
+            show_alert=True,
+        )
         return
 
-    today = time.strftime("%Y-%m-%d", time.gmtime())
+    await send_profile(
+        callback.message.chat.id,
+        profile,
+        vip=is_vip(uid),
+    )
 
-    if user.get("like_day") != today:
-        user["like_day"] = today
-        user["likes_today"] = 0
+    await callback.answer()
 
-    if action == "like":
-        limit = VIP_LIMITS["likes"] if is_vip(uid) else FREE_LIMITS["likes"]
 
-        if user.get("likes_today", 0) >= limit:
-            await callback.answer(
-                tr(uid, "daily_like_limit"),
-                show_alert=True
-            )
-            return
+# ---------------------------------------------------------------- startup
 
-        user["likes_today"] = user.get("likes_today", 0) + 1
-
-        user.setdefault("likes", [])
-
-        if target_id not in user["likes"]:
-            user["likes"].append(target_id)
-
-        target.setdefault("seen", [])
-
-        if uid not in target["seen"]:
-            target["seen"].append(uid)
-
-        save_db()
-
-        try:
-            await bot.send_message(
-                int(target_id),
-                tr(target_id, "new_like")
-            )
-        except Exception:
-            pass
-
-        if uid in target.get("likes", []):
-            try:
-                await bot.send_message(
-                    int(uid),
-                    tr(uid, "match_found")
-                )
-                await bot.send_message(
-                    int(target_id),
-                    tr(target_id, "match_found")
-                )
-
-                await bot.send_message(
-                    int(uid),
-                    contact_text(target_id)
-                )
-                await bot.send_message(
-                    int(target_id),
-                    contact_text(uid)
-                )
-            except Exception:
-                pass
-
-        await callback.answer(tr(uid, "like_sent"))
-
-    elif action == "skip":
-        user.setdefault("seen", [])
-
-        if target_id not in user["seen"]:
-            user["seen"].append(target_id)
-
-        save_db()
-        await callback.answer()
-
-    elif action == "report":
-        target.setdefault("reports", [])
-        target["reports"].append(uid)
-
-        save_db()
-
-        if ADMIN_ID:
-            try:
-                await bot.send_message(
-                    ADMIN_ID,
-                    f"Жалоба на пользователя: {target_id}\n"
-                    f"Отправитель: {uid}\n"
-                    f"Количество жалоб: {len(target['reports'])}"
-                )
-            except Exception:
-                pass
-
-        await callback.answer(tr(uid, "report_sent"))
-
-    try:
-        await callback.message.delete()
-    except Exception:
-        pass
-
-    await send_next(callback.message.chat.id, uid)
-
-# ---------------------------------------------------------------- запуск
+BOOT_TIME = time.time()
 
 
 async def main():
-    await init_db()
-    await bot.delete_webhook(drop_pending_updates=True)
+    global pool
 
-    backup_task = asyncio.create_task(backup_loop())
+    logging.basicConfig(
+        level=logging.INFO,
+        format="%(asctime)s | %(levelname)s | %(name)s | %(message)s",
+    )
 
     try:
-        await dp.start_polling(bot)
-    finally:
-        backup_task.cancel()
+        await init_db()
+
+        logging.info("Database initialized")
+
+        backup_task = asyncio.create_task(backup_loop())
 
         try:
-            await backup_task
-        except asyncio.CancelledError:
-            pass
+            logging.info("Jigyaro bot is starting")
 
-        await flush_db()
+            await dp.start_polling(bot)
 
+        finally:
+            backup_task.cancel()
+
+            try:
+                await backup_task
+            except asyncio.CancelledError:
+                pass
+
+    except Exception:
+        logging.exception("Fatal application error")
+        raise
+
+    finally:
         if pool is not None:
             await pool.close()
+
+        await bot.session.close()
 
 
 if __name__ == "__main__":
