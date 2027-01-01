@@ -412,7 +412,8 @@ def get_user(uid):
 
 def tr(uid, key):
     lang = get_user(uid).get("lang") or "en"
-    return TEXTS.get(lang, TEXTS["en"])[key]
+    translations = TEXTS.get(lang, TEXTS["en"])
+    return translations.get(key, TEXTS["en"].get(key, key))
 
 
 def btn(key):
